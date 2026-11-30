@@ -1,0 +1,18 @@
+font-family = "Hack"
+font-codepoint-map = U+E000-U+F8FF,U+F0000-U+FFFFD=JetBrainsMono Nerd Font Mono
+font-size = 13
+
+background = "#0a0a0a"
+foreground = "#eaeaea"
+
+cursor-color = "#ffffff"
+cursor-style = "block"
+
+selection-background = "#222222"
+selection-foreground = "#ffffff"
+
+window-padding-x = 10
+window-padding-y = 10
+
+background-opacity = 0.86
+background-opacity-cells = true

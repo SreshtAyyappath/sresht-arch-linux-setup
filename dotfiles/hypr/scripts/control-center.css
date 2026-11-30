@@ -1,0 +1,32 @@
+window { background: transparent; color: #e3f1f8; font-family: "JetBrains Mono"; }
+.panel {
+    background: #0c141e;
+    border: 1px solid #284453;
+    border-radius: 22px;
+    padding: 18px;
+}
+.heading { font-size: 20px; font-weight: 750; }
+.muted { color: #93afbf; font-size: 12px; }
+.status { color: #74d6f6; font-size: 12px; }
+.card, button.tile, .detail {
+    background: #11202b;
+    border: 1px solid #213544;
+    border-radius: 14px;
+    padding: 12px;
+}
+button { color: #e3f1f8; box-shadow: none; background-image: none; }
+button.tile:hover, button.row:hover, button.compact:hover { background: #173445; }
+button.tile:focus-visible, button.row:focus-visible, button.compact:focus-visible { outline: 2px solid #74d6f6; }
+button.row, button.compact {
+    background: #132431;
+    border: 1px solid #213544;
+    border-radius: 9px;
+    padding: 6px 10px;
+}
+button.row { min-height: 28px; }
+button.compact { min-height: 22px; }
+.tile-icon { color: #74d6f6; font-size: 19px; }
+.tile-title { font-weight: 700; }
+scale trough { background: #213544; border: none; min-height: 8px; }
+scale highlight { background: #52cbf7; border: none; }
+scale slider { background: #d2edf9; border: none; min-height: 14px; min-width: 14px; }

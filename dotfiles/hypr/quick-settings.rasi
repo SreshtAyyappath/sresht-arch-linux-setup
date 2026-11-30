@@ -1,0 +1,20 @@
+@import "rofi.rasi"
+
+configuration {
+    show-icons: false;
+}
+
+window {
+    location: northeast;
+    anchor: northeast;
+    x-offset: -12px;
+    y-offset: 52px;
+    width: 350px;
+    padding: 12px;
+}
+
+mainbox { spacing: 8px; }
+inputbar { padding: 9px 11px; }
+entry { placeholder: "Filter…"; }
+listview { lines: 8; fixed-height: false; }
+element { padding: 8px 10px; }

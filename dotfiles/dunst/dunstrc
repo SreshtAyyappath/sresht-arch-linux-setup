@@ -1,0 +1,43 @@
+[global]
+    origin = top-right
+    offset = (12, 54)
+    width = (235, 360)
+    notification_limit = 4
+    font = JetBrains Mono 11
+    padding = 12
+    horizontal_padding = 14
+    frame_width = 1
+    frame_color = "#213544"
+    corner_radius = 12
+    gap_size = 6
+    progress_bar = true
+    progress_bar_height = 6
+    progress_bar_min_width = 170
+    progress_bar_max_width = 250
+    progress_bar_frame_width = 0
+    progress_bar_corner_radius = 3
+    markup = yes
+
+[urgency_low]
+    background = "#0c141e"
+    foreground = "#e3f1f8"
+    highlight = "#74d6f6"
+    timeout = 3
+
+[urgency_normal]
+    background = "#0c141e"
+    foreground = "#e3f1f8"
+    highlight = "#74d6f6"
+    timeout = 5
+
+[urgency_critical]
+    background = "#0c141e"
+    foreground = "#e3f1f8"
+    frame_color = "#ef8596"
+    timeout = 0
+
+[desktop-controls]
+    appname = Desktop controls
+    format = "<b>%s</b>"
+    timeout = 1.4
+    history_ignore = true

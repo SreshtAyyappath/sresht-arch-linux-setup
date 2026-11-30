@@ -1,0 +1,101 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 38,
+  "margin-top": 8,
+  "margin-left": 12,
+  "margin-right": 12,
+  "spacing": 3,
+  "modules-left": ["custom/apps", "hyprland/workspaces", "mpris"],
+  "modules-center": ["clock"],
+  "modules-right": ["privacy", "custom/dnd", "tray", "network", "bluetooth", "wireplumber", "battery", "custom/control-center"],
+
+  "custom/apps": {
+    "format": "󰀻",
+    "tooltip-format": "Applications · Super+Space",
+    "on-click": "rofi -theme ~/.config/hypr/rofi.rasi -show drun"
+  },
+  "custom/control-center": {
+    "format": "{}",
+    "return-type": "json",
+    "exec": "python -B ~/.config/waybar/status.py system",
+    "interval": 10,
+    "on-click": "python -B ~/.config/hypr/scripts/control-center.py"
+  },
+  "hyprland/workspaces": {
+    "format": "{id}{icon}",
+    "format-icons": {"empty": "", "default": " ·"},
+    "sort-by-number": true,
+    "persistent-workspaces": {"1": [], "2": [], "3": [], "4": []},
+    "move-to-monitor": true,
+    "disable-scroll": true
+  },
+  "mpris": {
+    "format": "󰎈  {title}",
+    "format-stopped": "",
+    "hide-on-paused": true,
+    "title-len": 20,
+    "tooltip-format": "{title}\n{artist} · {player}"
+  },
+  "privacy": {
+    "icon-size": 14,
+    "modules": [{"type": "audio-in"}],
+    "ignore-monitor": true,
+    "on-click": "pavucontrol"
+  },
+  "custom/dnd": {
+    "format": "{}",
+    "return-type": "json",
+    "exec": "python -B ~/.config/waybar/status.py dnd",
+    "hide-empty-text": true,
+    "interval": 3,
+    "on-click": "dunstctl set-paused false"
+  },
+  "clock": {
+    "format": "{:%a, %d %b  ·  %H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+  "network": {
+    "format-wifi": "  {essid}",
+    "format-ethernet": "󰈀  Wired",
+    "format-disconnected": "󰖪  Offline",
+    "max-length": 24,
+    "tooltip-format-wifi": "{essid} · {signalStrength}% · {ipaddr}",
+    "on-click": "python ~/.config/hypr/scripts/quick-settings.py wifi",
+    "on-click-right": "nm-connection-editor"
+  },
+  "bluetooth": {
+    "format": "",
+    "format-disabled": "󰂲",
+    "format-off": "󰂲",
+    "format-connected": "  {num_connections}",
+    "format-connected-battery": "  {device_battery_percentage}%",
+    "tooltip-format": "Bluetooth · {status}",
+    "tooltip-format-connected": "{device_enumerate}",
+    "tooltip-format-connected-battery": "{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "tooltip-format-enumerate-connected-battery": "{device_alias} · {device_battery_percentage}%",
+    "on-click": "python ~/.config/hypr/scripts/quick-settings.py bluetooth",
+    "on-click-right": "/usr/bin/kcmshell6 kcm_bluetooth"
+  },
+  "wireplumber": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "󰝟  Muted",
+    "format-icons": ["󰕿", "󰖀", "󰕾"],
+    "on-click": "pavucontrol",
+    "on-click-right": "bash ~/.config/hypr/scripts/desktop-controls.sh mute",
+    "on-scroll-up": "bash ~/.config/hypr/scripts/desktop-controls.sh volume-up",
+    "on-scroll-down": "bash ~/.config/hypr/scripts/desktop-controls.sh volume-down"
+  },
+  "battery": {
+    "states": {"warning": 25, "critical": 12},
+    "format": "{icon}  {capacity}%",
+    "format-charging": "󰂄  {capacity}%",
+    "format-plugged": "󰚥  {capacity}%",
+    "format-icons": ["󰂎", "󰁼", "󰁾", "󰂀", "󰂂", "󰁹"]
+  },
+  "tray": {
+    "icon-size": 15,
+    "spacing": 8
+  }
+}

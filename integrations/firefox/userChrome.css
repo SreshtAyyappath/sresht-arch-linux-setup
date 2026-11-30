@@ -1,0 +1,65 @@
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  @media not (forced-colors: active) {
+    :root {
+      color-scheme: dark !important;
+      --toolbox-background-color: #0a1119 !important;
+      --toolbox-background-color-inactive: #0a1119 !important;
+      --toolbox-text-color: #d2e6f2 !important;
+      --toolbox-text-color-inactive: #93afbf !important;
+      --toolbar-bgcolor: #0c141e !important;
+      --toolbar-background-color: #0c141e !important;
+      --toolbar-text-color: #d2e6f2 !important;
+      --toolbar-field-background-color: #132431 !important;
+      --toolbar-field-focus-background-color: #11202b !important;
+      --toolbar-field-color: #d2e6f2 !important;
+      --toolbar-field-focus-color: #e3f1f8 !important;
+      --toolbar-field-border-color: #213544 !important;
+      --toolbar-field-border-color-focus: #52cbf7 !important;
+      --toolbarbutton-icon-fill: #d2e6f2 !important;
+      --toolbarbutton-hover-background: #142d3d !important;
+      --toolbarbutton-active-background: #173b50 !important;
+      --tab-background-color-hover: #132431 !important;
+      --tab-background-color-selected: #173042 !important;
+      --tab-border-color-selected: #34637a !important;
+      --tab-border-color-accent: #34637a !important;
+      --tab-selected-textcolor: #eef8ff !important;
+      --tabs-navbar-separator-color: #213544 !important;
+      --chrome-content-separator-color: #213544 !important;
+      --focus-outline-color: #52cbf7 !important;
+      --sidebar-background-color: #0c141e !important;
+      --sidebar-text-color: #d2e6f2 !important;
+    }
+
+    #navigator-toolbox {
+      background-color: #0a1119 !important;
+      color: #d2e6f2 !important;
+      font-family: "Adwaita Sans", sans-serif !important;
+    }
+
+    #nav-bar, #PersonalToolbar {
+      background-color: #0c141e !important;
+      color: #d2e6f2 !important;
+    }
+
+    .tabbrowser-tab .tab-background {
+      border-radius: 8px !important;
+    }
+
+    .tabbrowser-tab[selected] .tab-background {
+      background: #173042 !important;
+      box-shadow: inset 0 -2px #52cbf7 !important;
+    }
+
+    .tabbrowser-tab[selected] .tab-content {
+      color: #eef8ff !important;
+    }
+
+    panel, menupopup {
+      --panel-background-color: #0c141e !important;
+      --panel-text-color: #e3f1f8 !important;
+      --panel-icon-fill: #d2e6f2 !important;
+      --panel-border-color: #213544 !important;
+      --panel-item-hover-bgcolor: #173b50 !important;
+    }
+  }
+}

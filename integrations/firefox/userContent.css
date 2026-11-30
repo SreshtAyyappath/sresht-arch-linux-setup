@@ -1,0 +1,17 @@
+@-moz-document url("about:newtab"), url("about:home") {
+  @media not (forced-colors: active) {
+    body {
+      color-scheme: dark;
+      background-color: #0a1119 !important;
+      --newtab-background-color: #0a1119 !important;
+      --newtab-background-color-secondary: #132431 !important;
+      --newtab-background-card: #0c141e !important;
+      --newtab-text-primary-color: #e3f1f8 !important;
+      --newtab-text-secondary-color: #93afbf !important;
+      --newtab-primary-action-background: #52cbf7 !important;
+      --newtab-element-hover-color: #173b50 !important;
+      --newtab-border-color: #213544 !important;
+      --newtab-search-border-color: #213544 !important;
+    }
+  }
+}

@@ -1,0 +1,35 @@
+window.quick-look {
+    background: transparent;
+    color: #e3f1f8;
+    font-family: "Adwaita Sans";
+}
+.preview-panel {
+    background: rgba(12, 20, 30, 0.94);
+    border: 1px solid #284453;
+    border-radius: 18px;
+    padding: 16px;
+}
+.filename { color: #e3f1f8; font-weight: 700; font-size: 18px; }
+.hint { color: #93afbf; font-size: 13px; }
+.preview-body {
+    background: #0a1119;
+    border: 1px solid #213544;
+    border-radius: 11px;
+    padding: 9px;
+}
+.preview-button {
+    background: #132431;
+    color: #d2edf9;
+    border: 1px solid #213544;
+    border-radius: 9px;
+    box-shadow: none;
+    padding: 5px 11px;
+}
+.preview-button:hover { background: #173b50; color: #74d6f6; }
+.preview-button:disabled { color: #6c899c; }
+.file-text, .file-text text {
+    background: #0a1119;
+    color: #d2e6f2;
+    font-family: "JetBrains Mono";
+    font-size: 13px;
+}
