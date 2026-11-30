@@ -1,4 +1,4 @@
-# Arch Hyprland dotfiles
+# Sresht’s Arch Linux Setup
 
 An Arch Linux and Hyprland desktop with a dark navy and cyan theme. It includes
 Waybar, Control Center, Kitty, Ghostty, Rofi, Dunst, a digital-watch lock screen,
